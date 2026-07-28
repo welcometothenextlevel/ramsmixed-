@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="Rams Food">
+  <rect width="48" height="48" rx="10" fill="#15110C"/>
+  <g fill="none" stroke="#C08A2E" stroke-width="1.5">
+    <circle cx="24" cy="24" r="19.5"/>
+  </g>
+  <path d="M24 10c-4.6 5.6-4.6 11.2 0 16.8 4.6-5.6 4.6-11.2 0-16.8z" fill="#C08A2E"/>
+  <path d="M14 22.5c3.4 4.2 6.9 5.7 10 4.6M34 22.5c-3.4 4.2-6.9 5.7-10 4.6" fill="none" stroke="#C08A2E" stroke-width="1.4"/>
+  <text x="24" y="40" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="12" fill="#FBF6EC">R</text>
+</svg>
